@@ -1,0 +1,28 @@
+export const translations = {
+  en: {
+    title: "MindMapp Engelholm",
+    subtitle: "Create, connect, and visualize your ideas.",
+    addNode: "Add Node",
+    addIdea: "Add Idea",
+    addTask: "Add Task",
+    addGoal: "Add Goal",
+    newNodeText: "New Idea",
+    newIdeaText: "New Idea",
+    newTaskText: "New Task",
+    newGoalText: "New Goal",
+    downloadPng: "Download PNG",
+  },
+  sv: {
+    title: "MindMapp Engelholm",
+    subtitle: "Skapa, anslut och visualisera dina idéer.",
+    addNode: "Lägg till Nod",
+    addIdea: "Lägg till Idé",
+    addTask: "Lägg till Uppgift",
+    addGoal: "Lägg till Mål",
+    newNodeText: "Ny Idé",
+    newIdeaText: "Ny Idé",
+    newTaskText: "Ny Uppgift",
+    newGoalText: "Nytt Mål",
+    downloadPng: "Ladda ner PNG",
+  },
+};

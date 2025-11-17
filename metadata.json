@@ -1,0 +1,5 @@
+{
+  "name": "MindMapp Engelholm",
+  "description": "An intuitive web application for creating and organizing mind maps. Users can create nodes with text and images, connect them to visualize relationships, and style them based on their hierarchical layer. This tool is designed for brainstorming, planning, and structuring ideas with ease.",
+  "requestFramePermissions": []
+}
